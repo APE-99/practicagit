@@ -1,8 +1,11 @@
 public class vehiculo {
    public static void main(String[] args) {
     System.out.println("Impresion\n");
-    for (int i = 0; i < 10; i++) {
-        System.out.println(i);
+    int i=0;
+    while (i<10) {
+      i++;
+      System.out.println(i);  
+    }
     }
    } 
-}
+
